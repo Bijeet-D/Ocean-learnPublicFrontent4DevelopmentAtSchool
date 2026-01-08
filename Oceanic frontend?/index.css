@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap");
+
+:root {
+	--bg-image: url("img/ChatGPT Image Jan 3, 2026, 05_53_57 PM.png");
+	--searchbarBg: rgba(0, 13, 46, 0.15);
+	--sidebarBg: rgba(0, 255, 255, 0.4);
+	--mainFontColor: rgb(240, 248, 255);
+	--sjInputPlaceholderColor: rgb(177, 219, 255);
+}
+
+
+body {
+	font-family: "Roboto", Arial, Helvetica, sans-serif;
+	margin: 0;
+	background-image: var(--bg-image);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+.flex-center {
+	display: flex;
+	justify-content: center;
+}
+
+.header-center {
+	align-items: center;
+	flex-direction: column;
+	margin-top: 10%;
+}
+
+.left-margin {
+	margin: 0px 16px;
+}
+
+#sj-frame {
+	border: none;
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	background-color: #111;
+}
+
+#sj-error {
+	color: #ff6666 !important;
+	white-space: pre-wrap;
+}
+
+#sj-error-code {
+	font-size: 12px;
+	color: #fff;
+	font-family: "Courier New", Courier, monospace;
+}
+
+
+
+main {
+	text-align: center;
+	color: var(--mainFontColor)
+}
+
+#search-headings {
+	position: absolute;
+	bottom: 40%;
+	left: 50%;
+	transform: translateX(-50%);
+}
+
+.input-sj {
+	height: 4em;
+	width: 40em;
+
+	background: var(--searchbarBg);
+	border: 0px;
+	border-radius: 2em;
+/*
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%); */
+
+}
+
+.input-sj::placeholder {
+	color: var(--sjInputPlaceholderColor);
+	text-shadow: 0 0 100 white;
+	text-align: center;
+	font-size: 1.3em;
+	font-family: 'Times New Roman', Times, serif;
+}
+
+
+
+/*SIDEBAR STYLING*/
+.header-main { /*ACUALLY A SIDEBAR*/
+	position: absolute;
+	display: flex;
+	flex-direction: column;
+	padding-top: 1em;
+	width: 4.5rem; 
+	height: 100vh;
+	transition: 0.3s ease;
+	background-color: var(--sidebarBg);
+	align-items: center;		
+}
+
+.header-main img {
+	width: 2rem;
+	height: 2rem;
+	margin-top: 0.5em;
+}
+
+#logo {
+	width: 3rem;
+	height: 3rem;
+}
+
+.header-main:hover {
+	width: 5.5rem;
+}
+
+
+.sidebar-icon {
+	transform: scale(1.4);
+}
+
+/*BTN ELEMENT STYLING*/
+.btn-element {
+	cursor: pointer;
+	transition: transform 0.15s ease;
+}
+
+.btn-element:hover {
+	transform: scale(1.05);
+}
+
+.btn-element:active {
+	transform: scale(1);
+}
+
+#content-frame {
+	position: absolute;
+	display: inline-block;
+	top: 0px;
+	right: 0px;
+	height: 100vh;
+	width: calc(100vw - 4.5rem);
+	border: 0px;
+}

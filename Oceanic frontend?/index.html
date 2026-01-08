@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0, shrink-to-fit=no"
+		/>
+		<title>Oceanic</title>
+
+		<link rel="shortcut icon" content="favicon.webp" />
+	<!--
+		<script src="/scram/scramjet.all.js"></script>
+		<script src="/baremux/index.js"></script>
+		<script src="register-sw.js" defer></script>
+		<script src="search.js" defer></script>
+		<script src="index.js" defer></script>
+	 UNCOMENT.   !!!!!!-->
+	 		<link rel="stylesheet" href="index.css" />
+	</head>
+
+	<body>
+	<main>
+		<iframe src="/start.html" id="content-frame"></iframe>
+		<div class="header-main">
+			<img id="logo" src="img/oceanic-logo.png" class="btn-element" onclick="sideBarIconOnClick('start.html')">
+			<p>⸻</p>
+			<img id="search-img" src="img/searchIcon.png" class="btn-element">
+			<img id="gms-img" src="img/GameLogoOceanicSqaure.png" class="btn-element" onclick="sideBarIconOnClick('gms.html')">
+			<img id="apps" src="img/AppsIconOceanic.png" class="btn-element">
+			<img id="ai" src="img/AILogoOceanic.png" class="btn-element">
+			<p id="hor-bar-top">⸻</p>
+			<img id="setting-img" src="img/SettingIconOceanic.png" class="btn-element">
+			<img id="github-icon-img" src="img/GithubIconOceanic.png" class="btn-element">
+		</div>
+
+
+</main>
+<style>
+	body {
+		overflow: hidden;
+	}
+</style>
+	<script>
+
+		const mainFrame = document.getElementById("content-frame");
+
+		function sideBarIconOnClick(page) {
+			mainFrame.src = page;
+		}
+
+	</script>
+
+	</body>
+</html>

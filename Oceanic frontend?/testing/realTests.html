@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 class="title">Hello World!</h1>
+      <p id="currentTime"></p>
+      <button type="submit" onclick="copy_to_clipboard('test copy')">zz</button>
+      <script>
+        function copy_to_clipboard(text) {
+
+
+    navigator.clipboard.writeText( text );
+
+  }
+
+      </script>
+  </body>
+</html>
